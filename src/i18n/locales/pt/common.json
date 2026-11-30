@@ -8,6 +8,13 @@
   "FrequentlyAskedQuestions": "Perguntas frequentes",
   "LearnMore": "Saber Mais",
   "WhatAreYouLookingFor": "O que você está procurando?",
+  "MoreArticles": "Mais artigos:",
+  "NewsTags": {
+    "patchNotes": "Notas de Patch",
+    "storeUpdate": "Atualização da Loja",
+    "update": "Atualização",
+    "news": "Notícia"
+  },
   "alert": {
     "titulo": "Atenção",
     "subtitulo": "Este site tem caráter estudantil. Nenhuma informação aqui deve ser interpretada ou utilizada com fins comerciais."

@@ -8,6 +8,13 @@
   "FrequentlyAskedQuestions": "Frequently Asked Questions",
   "LearnMore": "Learn More",
   "WhatAreYouLookingFor": "What are you looking for?",
+  "MoreArticles": "More articles:",
+  "NewsTags": {
+    "patchNotes": "Patch Notes",
+    "storeUpdate": "Store Update",
+    "update": "Update",
+    "news": "News"
+  },
   "alert": {
     "titulo": "Attention",
     "subtitulo": "This site is student-oriented. No information here should be interpreted or used for commercial purposes."

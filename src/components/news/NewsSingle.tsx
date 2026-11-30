@@ -2,9 +2,10 @@ import { useState, useEffect } from "react";
 import { useParams } from "react-router";
 import Data from "../../data/News.json";
 import { useTranslation } from "react-i18next";
+import MoreArticles from "./MoreArticles";
 
 // Traduções
-import enNews from "../../i18n/locales/en/news.json";
+import enNews from "../../i18n/locales/en/News.json";
 import ptNews from "../../i18n/locales/pt/News.json";
 
 // --------------------------------- TIPOS
@@ -94,6 +95,11 @@ function normalizeSlug(raw?: string | null) {
 function formatRichText(text: string) {
   if (!text) return "";
   let formatted = text.replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
+  // links no formato [texto](https://url)
+  formatted = formatted.replace(
+    /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,
+    '<a href="$2" target="_blank" rel="noopener noreferrer" class="underline hover:text-yellow-arc transition-colors">$1</a>'
+  );
   formatted = formatted.replace(/\n/g, "<br/>");
   return formatted;
 }
@@ -365,6 +371,8 @@ export default function NewsSingle() {
               return null;
           }
         })}
+
+        <MoreArticles currentSlug={noticia.slug} />
       </div>
     </article>
   );

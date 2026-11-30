@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import GridCardNews from "../components/news/GridCardNews";
+import NewsList from "../components/news/NewsList";
 import { useTranslation } from "react-i18next";
 import NewsSkeleton from "../components/NewsSkeleton";
 import data from "../data/News.json";
@@ -31,11 +31,11 @@ export default function News() {
         </div>
       </div>
 
-      <div className="w-[70%] py-5 md:w-[90%] max-w-[90rem]">
+      <div className="w-[90%] py-5 max-w-[86rem]">
         {loading ? (
-          <NewsSkeleton count={12} />
+          <NewsSkeleton count={8} />
         ) : (
-          <GridCardNews noticias={noticias} />
+          <NewsList noticias={noticias} />
         )}
       </div>
     </div>
