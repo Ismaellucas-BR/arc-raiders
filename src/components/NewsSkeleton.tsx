@@ -1,15 +1,17 @@
 export default function NewsSkeleton({ count = 4 }) {
   return (
-    <div className="flex flex-col gap-5 md:flex-wrap md:flex-row md:justify-center md:items-center w-full">
-      {[...Array(count)].map((_, i) => (
+    <div className="flex flex-col w-full">
+      <div className="h-[220px] md:h-[250px] bg-dark-blue/80 border-l-4 border-yellow-arc animate-pulse" />
+      {[...Array(Math.max(count - 1, 0))].map((_, i) => (
         <div
           key={i}
-          className="flex flex-col bg-white rounded-md shadow-md h-[280px] w-full md:w-[45%] xl:w-[23%]">
-          <div className="h-40 bg-gray-300 rounded-t-md animate-pulse" />
-          <div className="p-4 flex flex-col gap-3">
-            <div className="h-4 bg-gray-300 w-3/4 rounded animate-pulse" />
-            <div className="h-4 bg-gray-200 w-1/2 rounded animate-pulse" />
+          className="flex items-center justify-between gap-4 px-4 py-4 border-b border-dark-blue/15">
+          <div className="flex flex-col gap-3 w-full">
+            <div className="h-4 w-16 bg-gray-300 rounded animate-pulse" />
+            <div className="h-5 w-3/4 bg-gray-300 rounded animate-pulse" />
+            <div className="h-3 w-1/4 bg-gray-200 rounded animate-pulse" />
           </div>
+          <div className="w-[110px] h-[60px] md:w-[300px] md:h-[100px] shrink-0 bg-gray-300 animate-pulse" />
         </div>
       ))}
     </div>

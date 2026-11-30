@@ -1,7 +1,64 @@
 [
   {
+    "slug": "black-friday-2026-50-off",
+    "thumb": "/imgs/black-friday-2026.png",
+    "date": "November 20, 2026",
+    "barra-amarela": "",
+    "items": [
+      {
+        "type": "title",
+        "value": "ARC Raiders Black Friday 2026: Where and When to Get 50% Off"
+      },
+      {
+        "type": "date",
+        "value": "November 20, 2026"
+      },
+      {
+        "type": "barra-amarela",
+        "value": ""
+      },
+      {
+        "type": "paragraph",
+        "value": "If you have been waiting to drop into the Rust Belt, Black Friday 2026 is the ideal time to ready up."
+      },
+      {
+        "type": "paragraph",
+        "value": "ARC Raiders is now **50% off** across all major platforms (Epic, Deluxe Edition + upgrade only). Deluxe Edition upgrades are also discounted by 50% on participating storefronts."
+      },
+      {
+        "type": "paragraph",
+        "value": "Because each digital storefront runs on a slightly different Black Friday schedule, check the dates below so you do not miss the window on your preferred platform:"
+      },
+      {
+        "type": "list",
+        "value": [
+          "**PlayStation 5:** Available from **Nov 16 - Nov 30 (Base game only)**. [Buy on PlayStation Store](https://store.playstation.com/search/ARC%20Raiders)",
+          "**Epic Games Store:** Available from **Nov 17 - Dec 1 (Deluxe Edition and Deluxe Edition upgrade)**. [Buy on Epic Games Store](https://store.epicgames.com/browse?q=ARC%20Raiders)",
+          "**Steam:** Available from **Nov 19 - Dec 3 (Base, Deluxe, Upgrade)**. [Buy on Steam](https://store.steampowered.com/app/1808500/ARC_Raiders/)",
+          "**Xbox Series X|S:** Available from **Nov 19 - Dec 3 (Base, Deluxe, Upgrade)**. [Buy on Xbox Store](https://www.xbox.com/search?q=ARC+Raiders)"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "value": "With cross-platform multiplayer supported across PC and consoles, and the **Live Update 2.7.0** coming soon, now is the best time to squad up and get Topside."
+      },
+      {
+        "type": "paragraph",
+        "value": "See you there!"
+      },
+      {
+        "type": "paragraph",
+        "value": "The ARC Raiders Team"
+      },
+      {
+        "type": "barra-amarela",
+        "value": ""
+      }
+    ]
+  },
+  {
     "slug": "full-ost-release",
-    "thumb": "https://arcraiders.developerismaellucas.com/imgs/b40a0726-bf0c-full-ost-release-card-300x200-300x200.png",
+    "thumb": "/imgs/full-ost-release.png",
     "date": "November 7, 2025",
     "barra-amarela": "",
     "items": [
@@ -20,7 +77,7 @@
   },
   {
     "slug": "new-map-conditions",
-    "thumb": "https://arcraiders.developerismaellucas.com/imgs/6a416696-aa6f-new-map-conditions-card-300x200-300x200.png",
+    "thumb": "/imgs/new-map-conditions.png",
     "date": "November 7, 2025",
     "barra-amarela": "",
     "items": [
@@ -39,7 +96,7 @@
       },
       {
         "type": "image",
-        "value": "https://arcraiders.developerismaellucas.com/imgs/ca7f1e5a-6a7d-ArcRaiders_MapConditions_ElectromagneticStorm_16-9-1024x576.jpg"
+        "value": "/imgs/map-conditions-electromagnetic-storm.jpg"
       },
 
       { "type": "title", "value": "Hidden Bunker" },
@@ -49,7 +106,7 @@
       },
       {
         "type": "image",
-        "value": "https://arcraiders.developerismaellucas.com/imgs/bbf29359-06eb-ArcRaiders_MapConditions_HiddenBunker_16-9-1024x576.jpg"
+        "value": "/imgs/map-conditions-hidden-bunker.jpg"
       },
 
       { "type": "title", "value": "Night Raid" },
@@ -59,13 +116,13 @@
       },
       {
         "type": "image",
-        "value": "https://arcraiders.developerismaellucas.com/imgs/59bfe924-e89c-ArcRaiders_MapConditions_NightRaid_16-9-1024x576.jpg"
+        "value": "/imgs/map-conditions-night-raid.jpg"
       }
     ]
   },
   {
     "slug": "launch-thank-you",
-    "thumb": "https://arcraiders.developerismaellucas.com/imgs/b6aef103-c3b9-launch-thank-you-card-300x200-300x200.png",
+    "thumb": "/imgs/launch-thank-you.png",
     "date": "November 10, 2025",
     "barra-amarela": "",
     "items": [
@@ -78,7 +135,7 @@
       },
       {
         "type": "image",
-        "value": "https://arcraiders.developerismaellucas.com/imgs/2f5049e6-446c-ARCRaiders_ThankYou700KCCU-1024x576.jpg"
+        "value": "/imgs/launch-thank-you-700k.jpg"
       },
       {
         "type": "paragraph",
@@ -88,7 +145,7 @@
   },
   {
     "slug": "duo-and-store-update",
-    "thumb": "https://arcraiders.developerismaellucas.com/imgs/347a08fb-0875-duo-and-store-update-card-300x200-300x200.png",
+    "thumb": "/imgs/duo-and-store-update.png",
     "date": "November 12, 2025",
     "barra-amarela": "",
     "items": [
@@ -132,7 +189,7 @@
   },
   {
     "slug": "north-line-update",
-    "thumb": "https://arcraiders.developerismaellucas.com/imgs/ab9b3686-ffe0-north-line-update-update-card-300x200-300x200.png",
+    "thumb": "/imgs/north-line-update.png",
     "date": "November 12, 2025",
     "barra-amarela": "",
     "items": [
@@ -158,7 +215,7 @@
       },
       {
         "type": "image",
-        "value": "https://arcraiders.developerismaellucas.com/imgs/0e6a2e98-8a98-ArcRaiders_BlogImage_NorthLine-1_16x9-1024x576.jpg"
+        "value": "/imgs/north-line-update-1.jpg"
       },
       { "type": "paragraph", "value": "Materials needed:" },
       {
@@ -183,7 +240,7 @@
       },
       {
         "type": "image",
-        "value": "https://arcraiders.developerismaellucas.com/imgs/bb86620d-e249-ArcRaiders_BlogImage_NorthLine-2_16x9-1024x576.jpg"
+        "value": "/imgs/north-line-update-2.jpg"
       },
       {
         "type": "paragraph",
@@ -213,7 +270,7 @@
   },
   {
     "slug": "north-line-patch-notes",
-    "thumb": "https://arcraiders.developerismaellucas.com/imgs/d8fcf0d5-0257-north-line-patch-notes-card-300x200-300x200.png",
+    "thumb": "/imgs/north-line-patch-notes.png",
     "date": "November 13, 2025",
     "barra-amarela": "",
     "items": [
@@ -222,7 +279,7 @@
       { "type": "barra-amarela", "value": "" },
       {
         "type": "image",
-        "value": "https://arcraiders.developerismaellucas.com/imgs/a604f4c4-1750-ARC%20Raiders_Steam_EventHeader_PatchNotes-StellaMontis_1920x622-1024x332.png"
+        "value": "/imgs/north-line-patch-notes-header.webp"
       },
       {
         "type": "title",
@@ -269,7 +326,7 @@
   },
   {
     "slug": "community-event-phase-two-has-begun",
-    "thumb": "https://arcraiders.developerismaellucas.com/imgs/08d7e3e6-b6aa-duck-update-patch-notes-1-3-0-card-300x200-300x200.png",
+    "thumb": "/imgs/community-event-phase-two.png",
     "date": "November 19, 2025",
     "barra-amarela": "",
     "items": [
@@ -293,7 +350,7 @@
       },
       {
         "type": "image",
-        "value": "https://arcraiders.developerismaellucas.com/imgs/b9c8b9a8-7ddb-ArcRaiders_KeyArt_StellaMontisInfographic_16-9_Final-V2-1024x576.jpg"
+        "value": "/imgs/community-event-phase-two-infographic.jpg"
       },
       {
         "type": "paragraph",
@@ -303,7 +360,7 @@
   },
   {
     "slug": "duck-update-patch-notes-1-3-0",
-    "thumb": "https://arcraiders.developerismaellucas.com/imgs/08d7e3e6-b6aa-duck-update-patch-notes-1-3-0-card-300x200-300x200.png",
+    "thumb": "/imgs/duck-update-patch-notes-1-3-0.png",
     "date": "November 20, 2025",
     "barra-amarela": "",
     "items": [
@@ -312,7 +369,7 @@
       { "type": "barra-amarela", "value": "" },
       {
         "type": "image",
-        "value": "https://arcraiders.developerismaellucas.com/imgs/76b1ba37-5011-ARC-Raiders_Steam_EventHeader_PatchNotes_Nov20Ducks_1920x622-1024x332 (2).jpg"
+        "value": "/imgs/duck-update-patch-notes-1-3-0-header.jpg"
       },
       {
         "type": "paragraph",
